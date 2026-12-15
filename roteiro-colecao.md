@@ -66,7 +66,7 @@ tópicos, que passam a ser a fila de produção, na ordem da ementa.
 Os tópicos restantes entram como notebooks 06–11, na ordem da ementa,
 sem renumerar os notebooks 01–05 já publicados.
 
-### 06 — Aritmética de ponto flutuante e erros
+### 01 — Aritmética de ponto flutuante e erros
 - **Ementa:** tópico 1. Representação binária, épsilon de máquina,
   arredondamento, erros absoluto/relativo, cancelamento catastrófico,
   propagação de erros.
@@ -76,7 +76,7 @@ sem renumerar os notebooks 01–05 já publicados.
 - **Pré-requisito:** nenhum da coleção; é a porta de entrada. **Nível:**
   núcleo, curto.
 
-### 07 — Zeros de funções reais
+### 02 — Zeros de funções reais
 - **Ementa:** tópico 2. Bisection, false position, fixed-point iteration, Newton's method,
   secant method; convergência e ordem; critério de parada.
 - **Experimento central:** mesma função pelos cinco métodos, tabela de
@@ -84,7 +84,7 @@ sem renumerar os notebooks 01–05 já publicados.
   notebooks 03–04.
 - **Pré-requisito:** 06 (erro e tolerância). **Nível:** núcleo.
 
-### 08 — Sistemas lineares
+### 03 — Sistemas lineares
 - **Ementa:** tópico 3. Gaussian elimination com pivotamento, LU factorization,
   métodos iterativos (Jacobi, Gauss–Seidel), condicionamento.
 - **Experimento central:** sistema mal condicionado (Hilbert pequeno)
@@ -93,14 +93,14 @@ sem renumerar os notebooks 01–05 já publicados.
 - **Pré-requisito:** Álgebra Linear (pré-requisito oficial da disciplina).
   **Nível:** núcleo.
 
-### 09 — Interpolação polinomial
+### 04 — Interpolação polinomial
 - **Ementa:** tópico 4. Lagrange, Newton (divided differences), erro de
   interpolação, fenômeno de Runge, splines como saída.
 - **Experimento central:** interpolar 1/(1+25x²) com nós igualmente
   espaçados × nós de Chebyshev, o gráfico do fenômeno de Runge.
 - **Pré-requisito:** 06. **Nível:** núcleo.
 
-### 10 — Integração numérica
+### 05 — Integração numérica
 - **Ementa:** tópico 5. Trapezoidal rule, Simpson's rule, Newton–Cotes, Gaussian
   quadrature; erro e ordem.
 - **Experimento central:** mesma integral pelas regras com n crescendo,
@@ -109,7 +109,7 @@ sem renumerar os notebooks 01–05 já publicados.
   Adams–Moulton (04).
 - **Pré-requisito:** 09 ajuda, não é obrigatório. **Nível:** núcleo.
 
-### 11 — Quadrados mínimos lineares
+### 06 — Quadrados mínimos lineares
 - **Ementa:** tópico 6. Ajuste linear e polinomial, equações normais,
   resíduo, leitura geométrica (projeção).
 - **Experimento central:** ajustar reta e parábola a dados com ruído;
@@ -119,7 +119,7 @@ sem renumerar os notebooks 01–05 já publicados.
   **linear** da ementa; o ajuste de parâmetro de EDO a dados (SIR) é outro
   tema e segue em stand-by, abaixo.
 
-### Bloco de EDOs — já pronto (01–05)
+### Bloco de EDOs 
 - **Ementa:** tópico 7, "tratamento de equações diferenciais ordinárias".
 - 01 Euler's method e modified Euler (Heun's method); 02 Runge–Kutta
   second-order (RK2) e fourth-order (RK4); 03 comparação dos quatro
