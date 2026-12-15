@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Se você usar esta coleção, cite-a usando os metadados abaixo."
+title: "Métodos Numéricos — Notebooks em Python"
+abstract: >-
+  Coleção de notebooks Jupyter em Python com resumo teórico e implementação
+  comentada de métodos numéricos para equações diferenciais ordinárias,
+  incluindo Euler's method, modified Euler (Heun's method), Runge-Kutta
+  methods, Adams-Bashforth, Adams-Moulton, predictor-corrector e aplicações
+  aos modelos SIR e Lorenz.
+type: software
+authors:
+  - family-names: "Pereira"
+    given-names: "Vanilson G."
+    orcid: "https://orcid.org/0000-0002-6963-2829"
+version: "1.0.0"
+date-released: 2026-12-15
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - métodos numéricos
+  - equações diferenciais ordinárias
+  - Python
+  - Jupyter
+  - ensino de matemática
