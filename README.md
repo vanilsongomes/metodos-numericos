@@ -4,10 +4,7 @@ Coleção de notebooks em **Python** (Jupyter, só `numpy` + `matplotlib`) com o
 resumo teórico e a implementação comentada, passo a passo, dos métodos
 numéricos da disciplina de Cálculo Numérico. Cada notebook é autossuficiente:
 objetivo → teoria → implementação → exemplo resolvido → experimentos →
-exercícios → referências. O código é escrito para ser lido: nomes claros,
-comentários que explicam cada passo do algoritmo e o problema de teste
-separado da implementação do método, para trocar o problema sem mexer no
-algoritmo.
+exercícios → referências. 
 
 **Estado atual da coleção:** está publicado o bloco de **equações
 diferenciais ordinárias (EDOs)**, notebooks 01–05, pensado para a orientação
@@ -154,15 +151,6 @@ polinomial, integração numérica, quadrados mínimos lineares e tratamento de
 equações diferenciais ordinárias. O roteiro completo, com o mapa
 ementa × notebooks, está em [`roteiro-colecao.md`](roteiro-colecao.md).
 
-Os notebooks 01–05 cobrem o último tópico, EDOs, e são os publicados agora,
-para orientação dos alunos nesse tema. Os próximos a criar, na ordem da
-ementa, são: ponto flutuante e erros; zeros de funções reais; sistemas
-lineares; interpolação polinomial; integração numérica; quadrados mínimos
-lineares. Temas fora da ementa (passo adaptativo, problemas rígidos e
-métodos implícitos, regiões de estabilidade, métodos de Taylor, problemas
-de valor de contorno e ajuste de modelo a dados) ficam em stand-by,
-guardados para quando houver demanda.
-
 ## Bibliografia
 
 A coleção é em **Python**; as referências abaixo são as dos métodos e as do
@@ -231,28 +219,6 @@ ambiente de trabalho (Python científico e notebooks).
   inclusive no problema rígido de Van der Pol. É em **R**, não em Python:
   vale pela comparação erro × custo e por mostrar onde os métodos
   explícitos encontram o limite, não pelo código.
-
-### Trabalho posterior: documentos dinâmicos em R
-
-A abordagem de documentos dinâmicos da edição especial da *PRIMUS* sobre
-ensino de EDOs por modelagem é toda em **R** (R Markdown, `deSolve`), e
-fica registrada aqui como referência para um trabalho posterior, fora do
-escopo desta coleção em Python:
-
-- Kostadinov, B.; Thiel, J.; Singh, S. Creating Dynamic Documents with R and
-  Python as a Computational and Visualization Tool for Teaching Differential
-  Equations. *PRIMUS*, 29(6), 584–605, 2019.
-  DOI: [10.1080/10511970.2018.1472161](https://doi.org/10.1080/10511970.2018.1472161)
-  (acesso fechado; material suplementar aberto em
-  [10.6084/m9.figshare.8343581](https://doi.org/10.6084/m9.figshare.8343581)).
-- McCarthy, C.; Swanson, E.; Winkel, B. Special Issue of PRIMUS: Modeling
-  Approach to Teaching Differential Equations. *PRIMUS*, 29(6), 503–508,
-  2019. DOI: [10.1080/10511970.2019.1565789](https://doi.org/10.1080/10511970.2019.1565789)
-  (texto de abertura da edição; mapa dos artigos do volume).
-- Ding, W. et al. Experience and Lessons Learned from Using SIMIODE Modeling
-  Scenarios. *PRIMUS*, 29(6), 571–583, 2019.
-  DOI: [10.1080/10511970.2018.1488318](https://doi.org/10.1080/10511970.2018.1488318)
-  (acesso fechado; resumo no ERIC).
 
 ## Licença
 
