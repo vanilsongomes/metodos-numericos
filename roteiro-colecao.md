@@ -1,9 +1,10 @@
 # Roteiro da coleção de notebooks — ajustado à ementa de Cálculo Numérico
 
-Estado atual: os notebooks 01–05, bloco de equações diferenciais
-ordinárias (EDOs), estão publicados para uso na orientação de alunos
-nesse tema. Os demais tópicos da ementa entram futuramente, na ordem
-da disciplina. O roteiro segue a ementa oficial de Cálculo Numérico
+Estado atual: a numeração da coleção segue a ordem da ementa, do 01 ao
+11. Os notebooks 07–11, bloco de equações diferenciais ordinárias
+(EDOs), último tópico da ementa, estão publicados para uso na orientação
+de alunos nesse tema. Os tópicos anteriores, notebooks 01–06, entram
+futuramente, na ordem da disciplina. O roteiro segue a ementa oficial de Cálculo Numérico
 do PPC novo da FAMAT/UFPA (anexos do projeto pedagógico de Matemática,
 Matemática — Breves). Temas fora da ementa ficam em **stand-by**.
 
@@ -46,16 +47,16 @@ disciplinas separadas no PPC.
 
 | # | Tópico da ementa | Notebook | Estado |
 |---|-----------------|----------|--------|
-| 1 | Aritmética de ponto flutuante | a criar | **próximo** |
-| 2 | Zeros de funções reais | a criar | a criar |
-| 3 | Sistemas lineares | a criar | a criar |
-| 4 | Interpolação polinomial | a criar | a criar |
-| 5 | Integração numérica | a criar | a criar |
-| 6 | Quadrados mínimos lineares | a criar | a criar |
-| 7 | Tratamento de equações diferenciais ordinárias | 01–05 prontos | pronto, com profundidade acima da ementa |
+| 1 | Aritmética de ponto flutuante | 01, a criar | **próximo** |
+| 2 | Zeros de funções reais | 02, a criar | a criar |
+| 3 | Sistemas lineares | 03, a criar | a criar |
+| 4 | Interpolação polinomial | 04, a criar | a criar |
+| 5 | Integração numérica | 05, a criar | a criar |
+| 6 | Quadrados mínimos lineares | 06, a criar | a criar |
+| 7 | Tratamento de equações diferenciais ordinárias | 07–11 prontos | pronto, com profundidade acima da ementa |
 
 Leitura do mapa: a coleção atual cobre, com folga, apenas o **último**
-tópico da ementa. Os notebooks 01–05 (Euler's method/modified Euler (Heun's method), RK2/RK4, comparação
+tópico da ementa. Os notebooks 07–11 (Euler's method/modified Euler (Heun's method), RK2/RK4, comparação
 erro × custo, Adams/predictor–corrector, aplicações SIR e Lorenz) já
 entregam o bloco de EDOs inteiro; Adams e predictor–corrector nem são
 nomeados na ementa, que é genérica nesse tópico. Faltam os seis primeiros
@@ -63,8 +64,8 @@ tópicos, que passam a ser a fila de produção, na ordem da ementa.
 
 ## Próximos notebooks, na ordem da ementa
 
-Os tópicos restantes entram como notebooks 06–11, na ordem da ementa,
-sem renumerar os notebooks 01–05 já publicados.
+Os tópicos restantes entram como notebooks 01–06, na ordem da ementa,
+sem renumerar os notebooks 07–11 já publicados.
 
 ### 01 — Aritmética de ponto flutuante e erros
 - **Ementa:** tópico 1. Representação binária, épsilon de máquina,
@@ -81,8 +82,8 @@ sem renumerar os notebooks 01–05 já publicados.
   secant method; convergência e ordem; critério de parada.
 - **Experimento central:** mesma função pelos cinco métodos, tabela de
   iterações × erro e ordem observada, no espírito erro × custo dos
-  notebooks 03–04.
-- **Pré-requisito:** 06 (erro e tolerância). **Nível:** núcleo.
+  notebooks 09–10.
+- **Pré-requisito:** 01 (erro e tolerância). **Nível:** núcleo.
 
 ### 03 — Sistemas lineares
 - **Ementa:** tópico 3. Gaussian elimination com pivotamento, LU factorization,
@@ -98,33 +99,33 @@ sem renumerar os notebooks 01–05 já publicados.
   interpolação, fenômeno de Runge, splines como saída.
 - **Experimento central:** interpolar 1/(1+25x²) com nós igualmente
   espaçados × nós de Chebyshev, o gráfico do fenômeno de Runge.
-- **Pré-requisito:** 06. **Nível:** núcleo.
+- **Pré-requisito:** 01. **Nível:** núcleo.
 
 ### 05 — Integração numérica
 - **Ementa:** tópico 5. Trapezoidal rule, Simpson's rule, Newton–Cotes, Gaussian
   quadrature; erro e ordem.
 - **Experimento central:** mesma integral pelas regras com n crescendo,
   ordem observada; Gauss com poucos nós vencendo Newton–Cotes com muitos.
-  Ponte natural: a trapezoidal rule reaparece no modified Euler (Heun's method) (01) e no
-  Adams–Moulton (04).
-- **Pré-requisito:** 09 ajuda, não é obrigatório. **Nível:** núcleo.
+  Ponte natural: a trapezoidal rule reaparece no modified Euler (Heun's method) (07) e no
+  Adams–Moulton (10).
+- **Pré-requisito:** 04 ajuda, não é obrigatório. **Nível:** núcleo.
 
 ### 06 — Quadrados mínimos lineares
 - **Ementa:** tópico 6. Ajuste linear e polinomial, equações normais,
   resíduo, leitura geométrica (projeção).
 - **Experimento central:** ajustar reta e parábola a dados com ruído;
   equações normais × solução por `numpy.linalg.lstsq` em problema mal
-  condicionado, ligando com o 08.
-- **Pré-requisito:** 08. **Nível:** núcleo. Atenção: este é o ajuste
+  condicionado, ligando com o 03.
+- **Pré-requisito:** 03. **Nível:** núcleo. Atenção: este é o ajuste
   **linear** da ementa; o ajuste de parâmetro de EDO a dados (SIR) é outro
   tema e segue em stand-by, abaixo.
 
-### Bloco de EDOs 
+### Bloco de EDOs (07–11, publicados)
 - **Ementa:** tópico 7, "tratamento de equações diferenciais ordinárias".
-- 01 Euler's method e modified Euler (Heun's method); 02 Runge–Kutta
-  second-order (RK2) e fourth-order (RK4); 03 comparação dos quatro
-  métodos (erro × custo); 04 Adams–Bashforth–Moulton +
-  predictor–corrector; 05 aplicações SIR e Lorenz.
+- 07 Euler's method e modified Euler (Heun's method); 08 Runge–Kutta
+  second-order (RK2) e fourth-order (RK4); 09 comparação dos quatro
+  métodos (erro × custo); 10 Adams–Bashforth–Moulton +
+  predictor–corrector; 11 aplicações SIR e Lorenz.
 - A profundidade (Adams, predictor–corrector, sistemas caóticos) vai além do
   que a ementa nomeia; fica como aprofundamento do tópico, sem custo para
   a disciplina.
@@ -137,8 +138,8 @@ na fila enquanto a ementa mandar.
 | Tema em stand-by | Por que espera |
 |------------------|----------------|
 | Adaptive step size (Runge–Kutta–Fehlberg / Dormand–Prince) | Não está na ementa; o bloco de EDOs já está completo para a disciplina |
-| Problemas rígidos e métodos implícitos (implicit Euler, implicit trapezoidal rule, BDF) | Não está na ementa; o implícito já aparece no Adams–Moulton do 04 |
+| Problemas rígidos e métodos implícitos (implicit Euler, implicit trapezoidal rule, BDF) | Não está na ementa; o implícito já aparece no Adams–Moulton do 10 |
 | Estabilidade e regiões de estabilidade | Não está na ementa de Cálculo Numérico; "noções de estabilidade" aparecem em EDO II, optativa teórica |
 | Taylor methods | Não está na ementa |
 | Problemas de valor de contorno (tiro, diferenças finitas) | Não está na ementa, que fala em EDOs sem distinguir PVI/PVC; o bloco pronto é de PVI |
-| Ajuste de modelo a dados com EDO (estimar β do SIR) | Não está na ementa; o tópico 6 é quadrados mínimos **lineares** (notebook 11 acima) |
+| Ajuste de modelo a dados com EDO (estimar β do SIR) | Não está na ementa; o tópico 6 é quadrados mínimos **lineares** (notebook 06 acima) |

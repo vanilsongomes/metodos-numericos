@@ -6,12 +6,14 @@ numéricos da disciplina de Cálculo Numérico. Cada notebook é autossuficiente
 objetivo → teoria → implementação → exemplo resolvido → experimentos →
 exercícios → referências. 
 
-**Estado atual da coleção:** está publicado o bloco de **equações
-diferenciais ordinárias (EDOs)**, notebooks 01–05, pensado para a orientação
-dos alunos nesse tema. Os demais tópicos da ementa da disciplina (ponto
-flutuante, zeros de funções, sistemas lineares, interpolação, integração
-numérica e quadrados mínimos lineares) entram futuramente, na ordem da
-ementa; o roteiro completo está em [`roteiro-colecao.md`](roteiro-colecao.md).
+**Estado atual da coleção:** a numeração segue a **ordem da ementa** de
+Cálculo Numérico, do 01 ao 11. Está publicado o bloco final, o de
+**equações diferenciais ordinárias (EDOs)**, notebooks 07–11, pensado para
+a orientação dos alunos nesse tema. Os tópicos anteriores da ementa
+(01 aritmética de ponto flutuante, 02 zeros de funções reais, 03 sistemas
+lineares, 04 interpolação polinomial, 05 integração numérica e
+06 quadrados mínimos lineares) entram futuramente, nessa ordem; o roteiro
+completo está em [`roteiro-colecao.md`](roteiro-colecao.md).
 
 ## Autoria
 
@@ -21,22 +23,34 @@ ementa; o roteiro completo está em [`roteiro-colecao.md`](roteiro-colecao.md).
 ## Como citar
 
 Pereira, Vanilson G. (2026). *Métodos Numéricos — Notebooks em Python*
-(versão 1.0.0) [Notebooks Jupyter]. ORCID:
+(versão 1.1.0) [Notebooks Jupyter]. ORCID:
 [0000-0002-6963-2829](https://orcid.org/0000-0002-6963-2829).
 
 Os metadados de citação também estão no arquivo
 [`CITATION.cff`](CITATION.cff), usado pelo GitHub para gerar a citação do
 repositório.
 
-## Os tópicos
+## Os tópicos, na ordem da ementa
 
-Todos os notebooks 01–04 usam o mesmo problema de teste,
+Os notebooks 01–06, correspondentes aos seis primeiros tópicos da ementa,
+estão em preparação:
+
+- **01 — Aritmética de ponto flutuante e erros** (a criar)
+- **02 — Zeros de funções reais** (a criar)
+- **03 — Sistemas lineares** (a criar)
+- **04 — Interpolação polinomial** (a criar)
+- **05 — Integração numérica** (a criar)
+- **06 — Quadrados mínimos lineares** (a criar)
+
+O bloco publicado é o último tópico da ementa, o tratamento de equações
+diferenciais ordinárias, notebooks 07–11. Todos os notebooks 07–10 usam o
+mesmo problema de teste,
 $y' = y - t^2 + 1$, $y(0) = 0{,}5$, em $[0, 2]$, com solução exata conhecida,
 para o erro de cada método poder ser medido de verdade.
 
-### 01 — Euler's method e modified Euler (Heun's method)
+### 07 — Euler's method e modified Euler (Heun's method)
 
-[`01-euler-and-modified-euler.ipynb`](01-euler-and-modified-euler.ipynb)
+[`07-euler-and-modified-euler.ipynb`](07-euler-and-modified-euler.ipynb)
 
 Os dois single-step methods mais simples para o problema de valor inicial
 (PVI): o Euler's method, derivado por Taylor, com erro local $O(h^2)$ e
@@ -45,21 +59,21 @@ correção, com erro local $O(h^3)$ e global $O(h^2)$. Exemplo resolvido com
 $h = 0{,}1$ em tabela e gráfico, e experimento variando $h$ que confirma as
 ordens 1 e 2, com discussão de erro × custo.
 
-### 02 — Runge–Kutta second-order (RK2) e fourth-order (RK4)
+### 08 — Runge–Kutta second-order (RK2) e fourth-order (RK4)
 
-[`02-runge-kutta.ipynb`](02-runge-kutta.ipynb)
+[`08-runge-kutta.ipynb`](08-runge-kutta.ipynb)
 
 A ideia dos Runge–Kutta methods: ordem alta sem derivadas de $f$, usando
 estágios intermediários. O RK2 como família (Heun e midpoint) e o RK4
 clássico, com a leitura geométrica dos quatro estágios e pesos 1-2-2-1.
-Tabela comparativa com Euler e Heun do notebook 01 (ordem × avaliações de
+Tabela comparativa com Euler e Heun do notebook 07 (ordem × avaliações de
 $f$ por passo), exemplo resolvido e experimento de ordem variando $h$:
 o erro do RK2 cai por fator 4 e o do RK4 por fator 16 a cada divisão de
 $h$ por 2.
 
-### 03 — Comparação dos quatro métodos
+### 09 — Comparação dos quatro métodos
 
-[`03-comparacao-dos-metodos.ipynb`](03-comparacao-dos-metodos.ipynb)
+[`09-comparacao-dos-metodos.ipynb`](09-comparacao-dos-metodos.ipynb)
 
 Euler, modified Euler, RK2 e RK4 lado a lado no mesmo problema. Primeiro
 com o mesmo passo $h$; depois na comparação justa, **erro × custo**, contando
@@ -69,9 +83,9 @@ resultados idênticos. Fecha com quando cada método faz sentido, inclusive os
 limites: função não suave, problemas rígidos e arredondamento com $h$
 pequeno demais.
 
-### 04 — Adams–Bashforth, Adams–Moulton e predictor–corrector
+### 10 — Adams–Bashforth, Adams–Moulton e predictor–corrector
 
-[`04-adams-bashforth-moulton.ipynb`](04-adams-bashforth-moulton.ipynb)
+[`10-adams-bashforth-moulton.ipynb`](10-adams-bashforth-moulton.ipynb)
 
 **Multistep methods**: reaproveitar as inclinações já calculadas e
 gastar uma única avaliação nova de $f$ por passo. Adams–Bashforth explícito
@@ -82,9 +96,9 @@ erro × custo com o RK4, contando as avaliações de verdade, partida incluída:
 o predictor–corrector entrega erro da mesma ordem do RK4 com cerca de metade
 das avaliações, e iterar o implícito até convergir sai mais caro que o RK4.
 
-### 05 — Aplicações: modelo SIR e sistema de Lorenz
+### 11 — Aplicações: modelo SIR e sistema de Lorenz
 
-[`05-aplicacoes-sir-e-lorenz.ipynb`](05-aplicacoes-sir-e-lorenz.ipynb)
+[`11-aplicacoes-sir-e-lorenz.ipynb`](11-aplicacoes-sir-e-lorenz.ipynb)
 
 Dos métodos para os problemas reais, agora com **sistemas** de EDOs,
 resolvidos com o RK4 e o predictor–corrector da própria coleção, sem solver
@@ -121,18 +135,19 @@ metodos-numericos/
 ├── CITATION.cff                            ← metadados para citar a coleção
 ├── LICENSE                                 ← licença MIT do código
 ├── LICENSE-CC-BY-4.0                       ← licença CC BY 4.0 dos textos e figuras
-├── 01-euler-and-modified-euler.ipynb       ← Euler's method e modified Euler (Heun's method)
-├── 02-runge-kutta.ipynb                    ← Runge–Kutta second-order (RK2) e fourth-order (RK4)
-├── 03-comparacao-dos-metodos.ipynb         ← comparação erro × custo dos quatro métodos
-├── 04-adams-bashforth-moulton.ipynb        ← Adams e predictor–corrector (multistep)
-└── 05-aplicacoes-sir-e-lorenz.ipynb        ← aplicações: SIR e Lorenz
+├── 07-euler-and-modified-euler.ipynb       ← Euler's method e modified Euler (Heun's method)
+├── 08-runge-kutta.ipynb                    ← Runge–Kutta second-order (RK2) e fourth-order (RK4)
+├── 09-comparacao-dos-metodos.ipynb         ← comparação erro × custo dos quatro métodos
+├── 10-adams-bashforth-moulton.ipynb        ← Adams e predictor–corrector (multistep)
+└── 11-aplicacoes-sir-e-lorenz.ipynb        ← aplicações: SIR e Lorenz
 ```
 
 Convenções para manter a coleção organizada:
 
 - **Um notebook por tema**, numerado (`01-`, `02-`, ...), com nome curto em
-  minúsculas e hífens. Os notebooks 01–05 são o bloco de EDOs; os tópicos
-  restantes da ementa entram depois como 06–11, sem renumerar os existentes.
+  minúsculas e hífens. A numeração segue a ordem da ementa: os notebooks
+  07–11 são o bloco de EDOs, último tópico da disciplina, e os tópicos
+  anteriores entram como 01–06, sem renumerar os existentes.
 - **Mesma estrutura interna** em todos: objetivo → teoria → implementação →
   exemplo → experimentos → exercícios → referências. O aluno aprende onde
   procurar cada coisa.
@@ -168,7 +183,7 @@ ambiente de trabalho (Python científico e notebooks).
 - Hairer, E.; Nørsett, S. P.; Wanner, G. *Solving Ordinary Differential
   Equations I: Nonstiff Problems*. 2ª ed. Berlin: Springer, 1993.
   (Referência avançada para os single-step e multistep methods dos
-  notebooks 01–04.)
+  notebooks 07–10.)
 
 ### Python científico e notebooks
 
@@ -202,13 +217,13 @@ ambiente de trabalho (Python científico e notebooks).
    147–155, 2024.
    DOI: [10.1093/teamat/hrad005](https://doi.org/10.1093/teamat/hrad005)
    (versão dos autores aberta). O Euler's method como porta de entrada,
-   em diálogo com o notebook 01.
+   em diálogo com o notebook 07.
 4. Workineh, Y.; Mekonnen, H.; Belew, B. Numerical methods for solving
    second-order initial value problems of ordinary differential equations
    with Euler and Runge-Kutta fourth-order methods. *Frontiers in Applied
    Mathematics and Statistics*, 10, 1360628, 2024.
    DOI: [10.3389/fams.2024.1360628](https://doi.org/10.3389/fams.2024.1360628)
-   (acesso aberto; leitura complementar à comparação do notebook 03).
+   (acesso aberto; leitura complementar à comparação do notebook 09).
 
 ### Comparação de solvers (leitura aplicada)
 
